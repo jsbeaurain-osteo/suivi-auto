@@ -30,3 +30,10 @@ Puis ouvrir http://localhost:3000
 
 ## Important
 Cette version stocke les données localement sur chaque appareil. Pour une synchronisation multi-appareils, il faudra ajouter une base de données (Supabase, par exemple) et un système de compte utilisateur.
+
+## Mise à jour V1.1
+
+- choix entre voiture et moto ;
+- modification des entretiens ;
+- mise à jour manuelle du kilométrage ;
+- conservation des anciennes données.
